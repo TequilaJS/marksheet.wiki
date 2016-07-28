@@ -9,6 +9,7 @@ Then you can go ahead and install `jekyll` as a `gem`.
     $ gem install jekyll
 
 Now, to behold and bask at your awesome translation work, do 
+
     $ jekyll serve
 
 Open up a browser window on `http://127.0.0.1:4000/` and you should be good to go. 
