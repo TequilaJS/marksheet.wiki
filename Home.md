@@ -1,6 +1,6 @@
 Welcome to the marksheet wiki!
 
-First off, you need to know this project was originally built to be served by [`jekyll`](https://jekyllrb.com/). This means that if you wanted to see it running on your local environment you need to install it on your machine.
+First off, you need to know this project was originally built to be served by [`jekyll`](https://jekyllrb.com/). This means that if you wanted to see the tutorial running on your local environment you need to install it on your machine.
 
 So if you don't have `ruby` installed on your environment, go ahead and [get it](https://www.ruby-lang.org/en/). (I personally recommend using [rvm](https://rvm.io/) to this end.)
 
